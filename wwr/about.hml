@@ -1,17 +1,19 @@
 <!DOCTYPE html>
 <html lang="en-US">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us | White Water Rafting Adventures</title>
-  <meta name="description" content="Learn about White Water Rafting Adventures, our river history, mission, and guided white water rafting experiences.">
-  <meta name="author" content="Divine Ekong">
+  <title>About Us | Whitewater Rafting Adventures</title>
+  <meta name="description" content="Learn about our whitewater rafting history, experienced guides, and river adventures.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles/rafting.css">
 </head>
 <body>
   <header>
-    <img src="images/logo.png" alt="White Water Rafting Logo">
-    <nav>
+    <img src="images/rafting-logo.png" alt="Whitewater Rafting Company Logo">
+    <nav aria-label="Primary Navigation">
       <a href="index.html">Home</a>
       <a href="about.html">About Us</a>
       <a href="trips.html">Trips</a>
@@ -21,35 +23,70 @@
 
   <main>
     <div class="hero">
-      <img src="images/hero.jpg" alt="Rafting crew paddling through white water rapids">
-      <h1>White Water Rafting Adventures</h1>
+      <img src="images/rafting-hero.jpg" alt="Rafters paddling through whitewater rapids">
+      <h1>About Us</h1>
       <article>
-        <img src="images/happy-client.jpg" alt="Smiling paddler on a rafting trip">
-        <p>Our mission is to share the thrill and natural beauty of white water rafting safely with every guest, from first-time rafters to seasoned river runners.</p>
+        <img src="images/happy-rafters.jpg" alt="Smiling rafters on a river expedition">
+        <p>
+          We craft safe, unforgettable river expeditions for beginners and seasoned thrill-seekers alike.
+          With certified guides and top-tier gear, every trip balances adventure with respect for wild rivers.
+        </p>
       </article>
     </div>
 
-    <section>
+    <section class="history">
       <h2>History</h2>
-      <p>Founded with a single raft and a commitment to river safety and conservation, White Water Rafting Adventures has guided adventurers through scenic canyons for years while protecting local waterways.</p>
+      <div class="history-grid">
+        <p>
+          Founded along rushing mountain rivers, our company began with a single raft, a compass, and a
+          commitment to sharing wild waterways responsibly.
+        </p>
+        <img src="images/history-river.jpg" alt="Historic view of river rafting expedition">
+        <p>
+          Over the years, we have grown into a dedicated team of river stewards and guides while keeping
+          our focus on safety, teamwork, and memorable outdoor experiences.
+        </p>
+      </div>
     </section>
 
-    <section>
+    <section class="adventures">
       <h2>Adventure Awaits You!</h2>
+      <div class="adventure-gallery">
+        <figure>
+          <img src="images/los-dientes.jpg" alt="Rafting through Los Dientes del Diablo rapids">
+          <figcaption>Los Dientes del Diablo</figcaption>
+        </figure>
+        <figure>
+          <img src="images/big-mallard.jpg" alt="Raft navigating Big Mallard rapid">
+          <figcaption>Big Mallard</figcaption>
+        </figure>
+        <figure>
+          <img src="images/half-day.jpg" alt="Half day scenic river rafting trip">
+          <figcaption>Half Day Adventure</figcaption>
+        </figure>
+        <figure>
+          <img src="images/salmon-run.jpg" alt="Paddlers running whitewater waves">
+          <figcaption>Snake River Run</figcaption>
+        </figure>
+        <figure>
+          <img src="images/canyon-splash.jpg" alt="Raft splashing through canyon rapids">
+          <figcaption>Canyon Splash</figcaption>
+        </figure>
+      </div>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 | White Water Rafting Adventures | Divine Ekong</p>
-    <nav class="socialmedia">
+    <p>&copy; 2026 Whitewater Rafting Company | Your Name</p>
+    <nav class="socialmedia" aria-label="Social Media">
       <a href="https://facebook.com">
-        <img src="images/facebook.svg" alt="Facebook">
-      </a>
-      <a href="https://twitter.com">
-        <img src="images/twitter.svg" alt="Twitter">
+        <img src="images/facebook.png" alt="Facebook">
       </a>
       <a href="https://instagram.com">
-        <img src="images/instagram.svg" alt="Instagram">
+        <img src="images/instagram.png" alt="Instagram">
+      </a>
+      <a href="https://youtube.com">
+        <img src="images/youtube.png" alt="YouTube">
       </a>
     </nav>
   </footer>
