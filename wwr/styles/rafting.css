@@ -136,3 +136,13 @@
 .submit-btn:focus {
     background-color: #07364a;
 }
+
+header img {
+    width: 120px;
+    height: auto;
+}
+
+.sociallinks img {
+    width: 28px;
+    height: 28px;
+}
