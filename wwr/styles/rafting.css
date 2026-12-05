@@ -142,10 +142,10 @@ header img {
     height: auto;
 }
 
+footer a img,
 footer nav img,
 footer .sociallinks img,
 footer .social-links img {
     width: 28px;
     height: 28px;
-}
 }
